@@ -1,0 +1,115 @@
+:root {
+  --pad: 14px;
+  --radius: 12px;
+  --text: #111;
+  --muted: #666;
+  --bg: #f5f6f8;
+  --card: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.app-header {
+  padding: var(--pad);
+  font-weight: 800;
+  background: var(--card);
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.app-content {
+  padding: var(--pad);
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.navbtn {
+  flex: 1;
+  border: 1px solid #ddd;
+  background: var(--card);
+  border-radius: 10px;
+  padding: 10px 6px;
+  font-weight: 700;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: var(--pad);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.title {
+  margin: 0 0 6px 0;
+}
+
+.muted {
+  margin: 0 0 12px 0;
+  color: var(--muted);
+}
+
+.out {
+  margin-top: 10px;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 10px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.outText {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #eef2ff;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+.btn {
+  width: 100%;
+  border: 0;
+  border-radius: var(--radius);
+  padding: 12px;
+  font-weight: 800;
+  margin-top: 10px;
+}
+
+.btn-primary {
+  background: #1e5eff;
+  color: white;
+}
+
+.btn-secondary {
+  background: #e9ecef;
+  color: #111;
+}
+
+.btn:active {
+  transform: scale(0.99);
+}
+
+@media (min-width: 768px) {
+  .app-content {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}

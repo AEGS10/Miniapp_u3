@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini App U3</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="app-header">
+    <span id="appTitle">Inicio</span>
+  </header>
+
+  <main class="app-content">
+
+    <nav class="nav">
+      <button class="navbtn" data-go="home">Inicio</button>
+      <button class="navbtn" data-go="data">Datos</button>
+      <button class="navbtn" data-go="gps">GPS</button>
+      <button class="navbtn" data-go="sens">Sensores</button>
+    </nav>
+
+    <section id="screenHome" class="screen active">
+      <div class="card">
+        <h2 class="title">Mini App Híbrida (U3)</h2>
+
+        <p class="muted">
+          Pantallas por contenedores + REST/JSON + GPS + Sensores.
+        </p>
+
+        <p class="muted">
+          Consejo: primero prueba "Datos". Luego GPS. Luego Sensores.
+        </p>
+      </div>
+    </section>
+
+    <section id="screenData" class="screen">
+      <div class="card">
+        <h2 class="title">Datos (REST/JSON)</h2>
+        <p class="muted">Descarga un usuario desde una API pública.</p>
+
+        <button id="btnLoadData" class="btn btn-primary">
+          Cargar datos
+        </button>
+
+        <pre id="outData" class="out"></pre>
+      </div>
+    </section>
+
+    <section id="screenGPS" class="screen">
+      <div class="card">
+        <h2 class="title">GPS</h2>
+        <p class="muted">
+          Muestra tu ubicación actual (acepta permisos).
+        </p>
+
+        <button id="btnGPS" class="btn btn-primary">
+          Ver mi ubicación
+        </button>
+
+        <p id="outGPS" class="outText"></p>
+      </div>
+    </section>
+
+    <section id="screenSens" class="screen">
+      <div class="card">
+        <h2 class="title">Sensores</h2>
+        <p class="muted">
+          Acelerómetro (X/Y/Z). Mejor en celular real.
+        </p>
+
+        <button id="btnSens" class="btn btn-primary">
+          Iniciar sensores
+        </button>
+
+        <button id="btnStopSens" class="btn btn-secondary">
+          Detener
+        </button>
+
+        <p id="outSens" class="outText"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
